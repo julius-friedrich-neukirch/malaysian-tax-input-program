@@ -1,0 +1,6 @@
+users.csv
+users_damaged_*.csv
+tax_records_damaged_*.csv
+__pycache__/
+*.pyc
+.venv/
